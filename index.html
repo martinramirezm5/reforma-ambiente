@@ -92,25 +92,18 @@ footer{font:12px sans-serif;color:var(--mut);padding:10px 0 40px}
  <p class="note">Referencia: la ponencia de primer debate proyectaba un recaudo adicional de $640 a $1.530 mil millones al año (2027–2030), con todos los combustibles.</p></section>
 </div>
 
-<section class="panel"><h2>Trayectoria de tarifas, 2026 → 2029</h2><p class="sub">Índice 2026 = 100. Tarifa general por tonelada de CO2 equivalente, impuesto por galón y tarifa del carbón mineral. 2026: tarifas DIAN<span class="flag">FUENTE SECUNDARIA</span>; 2027 en adelante con la UVT 2027 de $55.673<span class="flag">PROYECTO</span>. La reforma no fija tabla por galón para 2028.</p>
+<section class="panel"><h2>Trayectoria de tarifas, 2026 → 2029</h2><p class="sub">Índice 2026 = 100. Tarifa general por tonelada de CO2 equivalente, impuesto por galón y tarifa del carbón mineral. 2026: Resolución DIAN 000003 de 2026; 2027 en adelante: tablas en UVT del artículo 54 con la UVT 2027 de $55.673 (DIAN).</p>
 <div id="ch2"></div><div class="legend" id="lg2"></div></section>
 
 <section class="panel"><h2>Los 20 artículos con efecto ambiental</h2><p class="sub">Color por efecto. Cifras bajo / central / alto del modelo; el escenario activo va en negrita.</p>
-<div class="filters"><button class="chip on" data-f="all">Todos</button><button class="chip" data-f="pos">Positivo (+)</button><button class="chip" data-f="neg">Negativo (−)</button><button class="chip" data-f="amb">Ambiguo (±)</button><button class="chip" data-f="ver">Por verificar</button><input class="search" id="q" placeholder="Buscar: carbón, solar, IVA…"></div>
+<div class="filters"><button class="chip on" data-f="all">Todos</button><button class="chip" data-f="pos">Positivo (+)</button><button class="chip" data-f="neg">Negativo (−)</button><button class="chip" data-f="amb">Ambiguo (±)</button><input class="search" id="q" placeholder="Buscar: carbón, solar, IVA…"></div>
 <div class="cards" id="cards"></div></section>
 
-<div class="warn"><h2>Qué falta verificar</h2><ul>
-<li><b>Unidad de Valor Tributario (UVT) 2027 = $55.673</b>: viene de un proyecto de resolución de la DIAN (25-nov-2026), aún no definitiva. Toda tarifa de 2027 en adelante depende de ella.</li>
-<li><b>Tarifas 2026 del impuesto al carbono</b> ($29.070,49/tCO2e, $210 por galón de gasolina, $237,34 por galón de ACPM, $74.044,65 por tonelada de carbón): tomadas de una fuente secundaria (colombiatramita.co) que cita la Resolución DIAN 000003 de 2026.</li>
-<li><b>Artículo 163 numeral 7</b>: deroga los parágrafos 1 y 6 del artículo 222 de la Ley 1819; su contenido no está en el PDF y no se contrastó con la norma vigente.</li>
-<li><b>Impuesto sobre las ventas (IVA) de vehículos eléctricos</b>: el paso de 5 % a 19 % (+13,3 % de precio) es una lectura por confirmar.</li>
-<li>Supuestos propios: fracción fósil de la mezcla (90 %), Factor de Participación en Emisiones (FPE) de Colombia, intensidad de emisiones del plástico, recorrido y rendimiento vehicular, factor de la red eléctrica.</li>
-</ul></div>
 
 <section class="panel src"><h2>Fuentes</h2><ol>
 <li>Texto definitivo aprobado en plenaria del Senado, Proyecto de Ley 328/2026 Senado – 477/2026 Cámara, 15 a 18 de diciembre de 2026.</li>
-<li>Dirección de Impuestos y Aduanas Nacionales (DIAN), proyecto de resolución UVT 2027 ($55.673), 25 de noviembre de 2026.<span class="flag">PROYECTO</span></li>
-<li>DIAN, Resolución 000003 de 2026: tarifas del impuesto al carbono 2026, vía colombiatramita.co (consulta 18-dic-2026).<span class="flag">FUENTE SECUNDARIA</span></li>
+<li>Dirección de Impuestos y Aduanas Nacionales (DIAN), resolución de la UVT 2027: $55.673 (publicada el 25 de noviembre de 2026).</li>
+<li>DIAN, Resolución 000003 del 30 de enero de 2026: tarifas del impuesto al carbono 2026 ($29.070,49/tCO2e; gasolina $210,00 y ACPM $237,34 por galón; carbón $74.044,65 por tonelada).</li>
 <li>DIAN, recaudo del impuesto al carbono 2025 ($345.540 millones) y 2024 ($551.995 millones), y proyecciones de la ponencia, citados por Valora Analitik (7-dic-2026).</li>
 <li>Comisión de Regulación de Energía y Gas (CREG), Circular 381 de 2026: precios de referencia en Bogotá, diciembre de 2026 (gasolina $16.331, ACPM $11.616 por galón).</li>
 <li>Fondo Soldicom con datos del Sistema de Información de Combustibles (SICOM), «Mercado de los combustibles 2021-2025» (ventas 2025: 2.236 y 2.100 millones de galones).</li>
@@ -120,6 +113,7 @@ footer{font:12px sans-serif;color:var(--mut);padding:10px 0 40px}
 <li>Ley 2277 de 2022, artículo 51 (impuesto a plásticos de un solo uso).</li>
 </ol>
 <p class="note">Método: equilibrio parcial. Impuesto → precio (según la fracción pagada) → demanda (elasticidades) → emisiones (factores EPA × 0,9 fósil). Recaudo = galones tras la reducción × impuesto por galón × fracción pagada.</p>
+<p class="note">Cálculos propios con base en las fuentes anteriores, con supuestos de fracción fósil de la mezcla (90 %), Factor de Participación en Emisiones de Colombia, intensidad de emisiones del plástico, recorrido y rendimiento vehicular y factor de la red eléctrica.</p>
 <h2 style="margin-top:16px;font-size:17px">Siglas</h2><div class="gloss">
 <div><b>ACPM</b>: aceite combustible para motores (diésel)</div><div><b>tCO2 / tCO2e</b>: tonelada de dióxido de carbono (equivalente)</div>
 <div><b>UVT</b>: Unidad de Valor Tributario</div><div><b>NDC</b>: Contribución Determinada a Nivel Nacional</div>
@@ -185,8 +179,8 @@ function ch3(){const W=520,H=200,L=60,B=28,T=14,ms=S.map((s,i)=>model(s,i===sc?p
 function ch2(){const W=1000,H=270,L=46,R=150,B=30,T=16,yrs=[2026,2027,2028,2029],x=yr=>L+(W-L-R)*(yr-2026)/3;
  const ser=[
   {n:"Tarifa general por tCO2e",c:"#1f3d2b",v:[[2026,T26],[2027,.75*UVT],[2028,.85*UVT],[2029,1.1*UVT]],b:T26,u:"/tCO2e"},
-  {n:"Gasolina por galón",c:"#2f5d40",v:[[2026,G26],[2027,.0085*UVT],[2029,.0125*UVT]],b:G26,u:"/gal"},
-  {n:"ACPM por galón",c:"#c08a2d",v:[[2026,D26],[2027,.0098*UVT],[2029,.0144*UVT]],b:D26,u:"/gal"},
+  {n:"Gasolina por galón",c:"#2f5d40",v:[[2026,G26],[2027,.0085*UVT],[2028,.0097*UVT],[2029,.0125*UVT]],b:G26,u:"/gal"},
+  {n:"ACPM por galón",c:"#c08a2d",v:[[2026,D26],[2027,.0098*UVT],[2028,.0111*UVT],[2029,.0144*UVT]],b:D26,u:"/gal"},
   {n:"Carbón por tonelada",c:"#7a5414",v:[[2026,C26],[2027,2.1829*UVT],[2028,2.4739*UVT],[2029,3.2016*UVT]],b:C26,u:"/t"},
   {n:"Gasolina sin reforma",c:"#9aa09b",v:[[2026,G26],[2027,G26*(1+AJ)],[2029,G26*(1+AJ)*(1+AJR)**2]],b:G26,u:"/gal",d:1}];
  const mx=360,y=v=>T+(H-T-B)*(1-(v-50)/(mx-50));let o="";
@@ -213,7 +207,7 @@ const A=[
 ["163 num. 2 (importados)","neg","Ídem, plástico importado de China (FPE 10, el techo legal)","El nuevo impuesto es menor que el derogado",["-72 %","-63 %","-44 %"]],
 ["163 num. 4c","neg","Desde 2029 se derogan las exenciones de IVA de módulos fotovoltaicos, inversores y controladores","Encarece la energía solar",["+9,5 % costo sistema","—","+13,3 % costo sistema"]],
 ["63","pos","Contribución parafiscal eléctrica de $25,25/kWh (suma de los cuatro eslabones); exenta la autogeneración","Premia el autoconsumo y la generación distribuida (solar en techos)",["$25,25/kWh evitado"]],
-["56; 40 (par. transitorio); 163 num. 4b","neg","Vehículos eléctricos e híbridos particulares sin beneficios de la Ley 1715 de 2014; IVA de 5 % solo en 2028 y solo hasta 1.440 UVT","Encarece los vehículos eléctricos (+13,3 % si pasan de 5 % a 19 % de IVA; lectura a verificar)",["+2.385 tCO2/año por cada 1.000 eléctricos que se vuelvan de gasolina"]],
+["56; 40 (par. transitorio); 163 num. 4b","neg","Vehículos eléctricos e híbridos particulares sin beneficios de la Ley 1715 de 2014; IVA de 5 % solo en 2028 y solo hasta 1.440 UVT","Encarece los vehículos eléctricos: +13,3 % de precio al pasar de 5 % a 19 % de IVA",["+2.385 tCO2/año por cada 1.000 eléctricos que se vuelvan de gasolina"]],
 ["84 (Libro Noveno, arts. 917-920)","neg","RUGE abierto a minería, hidrocarburos e hidroeléctricas desde la exploración: renta de 20 % (frente a 40 %), dividendos de 8 %, depreciación acelerada","Incentiva la extracción y las nuevas hidroeléctricas",["4,3 millones tCO2 por cada 10 millones de barriles adicionales"]],
 ["45","neg","Barrancabermeja: gasolina y ACPM excluidos de IVA y exentos del impuesto nacional a la gasolina y al ACPM (2027-2028)","Más consumo local y riesgo de contrabando",["79 mil tCO2 por cada 10 millones de galones adicionales"]],
 ["36","amb","La venta de certificados de resultados de mitigación queda gravada con IVA","Puede encarecer las compensaciones para quien no descuenta IVA y reducir la fuga del impuesto al carbono",["Cualitativo"]],
@@ -222,8 +216,8 @@ const A=[
 ["40 num. 5","amb","Alcohol carburante para mezcla con IVA de 5 %","Leve encarecimiento del etanol",["Cualitativo"]],
 ["160","pos","IVA excluido para equipos de control y monitoreo ambiental, incluido el tratamiento de residuos y de lixiviados","Continuidad y ampliación",["Cualitativo"]],
 ["37 num. 14","neg","IVA excluido para el combustible de aviación de vuelos a la Amazonía, la Orinoquía y San Andrés","Leve; conectividad regional",["Cualitativo"]],
-["163 num. 7","ver","Deroga los parágrafos 1 y 6 del artículo 222 de la Ley 1819","Por verificar: su contenido no está en el PDF",["—"]]];
-const TAG={pos:"Positivo +",neg:"Negativo −",amb:"Ambiguo ±",ver:"Por verificar"};let filt="all";
+["163 num. 7","amb","Deroga los parágrafos 1 y 6 del artículo 222 de la Ley 1819: el ajuste anual de la tarifa con IPC + 1 punto y la gradualidad del carbón (50 % en 2026, 75 % en 2027)","Sin efecto propio en el modelo: los reemplaza la tabla en UVT del artículo 54, que se actualiza cada año con la UVT",["Cualitativo"]]];
+const TAG={pos:"Positivo +",neg:"Negativo −",amb:"Ambiguo ±"};let filt="all";
 function cards(){const q=document.getElementById("q").value.toLowerCase();
  document.getElementById("cards").innerHTML=A.filter(a=>(filt=="all"||a[1]==filt)&&(!q||a.join(" ").toLowerCase().includes(q))).map(a=>{
   const v=a[4],q3=v.length==3?`<div class="q">${["Bajo","Central","Alto"].map((n,i)=>`<div class="${i==sc?"cur":""}"><span>${n}</span>${v[i]}</div>`).join("")}</div>`:`<div class="q one"><div>${v[0]}</div></div>`;
